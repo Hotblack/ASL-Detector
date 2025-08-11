@@ -1,0 +1,1 @@
+If there is a java.io issue that happens when you start the program, go to settings then build, execution and deployment, then under build tools click gradle, and change the gradle jdk to Coretto 1.8. 
